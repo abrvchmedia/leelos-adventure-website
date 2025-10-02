@@ -1,36 +1,119 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Leelo's Adventure - Next.js Website
 
-## Getting Started
+A modern, responsive Next.js website for Leelo's Adventure YouTube channel featuring MMA breakdowns, jiu-jitsu technique analysis, and epic anime fight sequences.
 
-First, run the development server:
+## 🚀 Live Demo
+
+**Production URL:** https://leelos-adventure-nextjs-fnqx635zy-abrvchmedias-projects.vercel.app
+
+## ✨ Features
+
+- **Modern Next.js 15** with TypeScript and Tailwind CSS
+- **Vercel Analytics Integration** - Real-time visitor tracking
+- **Custom Event Tracking** - Track video clicks, newsletter signups, and user interactions
+- **Responsive Design** - Works perfectly on all devices
+- **YouTube Integration Ready** - Prepared for dynamic video content
+- **Email Signup Modal** - Newsletter subscription functionality
+- **Performance Optimized** - Built with Next.js best practices
+
+## 📊 Analytics Features
+
+- **Automatic Tracking**: Page views, sessions, performance metrics
+- **Custom Events**: 
+  - Video clicks with metadata
+  - Newsletter signups
+  - YouTube channel redirects
+  - Section views
+  - Email modal interactions
+
+## 🛠️ Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS
+- **Analytics**: Vercel Analytics
+- **Deployment**: Vercel
+- **Fonts**: Geist Sans & Geist Mono
+
+## 📦 Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/[your-username]/leelos-adventure-nextjs.git
+cd leelos-adventure-nextjs
+
+# Install dependencies
+npm install
+
+# Run development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Deployment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This project is automatically deployed to Vercel. Any push to the main branch will trigger a new deployment.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Manual Deployment
 
-## Learn More
+```bash
+# Deploy to Vercel
+npx vercel --prod
+```
 
-To learn more about Next.js, take a look at the following resources:
+## 📈 Analytics Setup
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The website includes Vercel Analytics with custom event tracking:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```typescript
+import { trackVideoClick, trackNewsletterSignup } from '@/components/analytics';
 
-## Deploy on Vercel
+// Track video interactions
+trackVideoClick('video-id', 'Video Title');
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+// Track newsletter signups
+trackNewsletterSignup('modal');
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎯 Channel Information
+
+- **Channel**: [Leelo's Adventure](https://www.youtube.com/@LeelosAdventure)
+- **Subscribers**: 26.5K+
+- **Videos**: 875+
+- **Total Views**: 25M+
+- **Started**: March 20, 2021
+
+## 📝 Content Focus
+
+- MMA fight breakdowns and analysis
+- Jiu-jitsu technique explanations
+- Anime fight sequence analysis
+- Combat sports insights and commentary
+
+## 🔧 Customization
+
+1. **YouTube API**: Set up YouTube Data API v3 for dynamic content
+2. **Email Service**: Connect to Mailchimp, ConvertKit, or similar
+3. **Custom Domain**: Configure in Vercel dashboard
+4. **Content**: Update with latest videos and information
+
+## 📄 License
+
+This project is licensed under the ISC License.
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push to the branch
+5. Open a Pull Request
+
+## 📞 Contact
+
+- **Email**: leelosadventure@gmail.com
+- **YouTube**: [@LeelosAdventure](https://www.youtube.com/@LeelosAdventure)
+- **Website**: [Live Demo](https://leelos-adventure-nextjs-fnqx635zy-abrvchmedias-projects.vercel.app)
+
+---
+
+Built with ❤️ for the MMA and combat sports community
